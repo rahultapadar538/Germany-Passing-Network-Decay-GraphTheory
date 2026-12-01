@@ -11,4 +11,5 @@ Each team's match passing structure is modeled as a weighted directed graph $G =
 ```bash
 pip install -r requirements.txt
 python germany_network_decay.py
-
+```
+![Germany Network Evolution 2014-2026](germany_network_evolution.png)
